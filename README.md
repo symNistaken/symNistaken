@@ -42,9 +42,9 @@ I'm **Berkay**, a developer interested in **backend development, AI, and data**.
 ### Tech stack
 
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,cs,js,html,css,flask,dotnet,electron,opencv,scikitlearn,pandas,sqlite,git&theme=dark&perline=7" width="380" alt="Python, C#, JavaScript, HTML, CSS, Flask, .NET, Electron, OpenCV, scikit-learn, pandas, SQLite and Git" />
+  <img src="assets/tech-stack.svg" width="380" alt="Python, C#, JavaScript, HTML, CSS, Flask, .NET, Electron, OpenCV, scikit-learn, SQLite and Git" />
 </p>
-<p><sub>Also: WPF · REST APIs · embeddings and semantic search (RAG) · GitHub Actions</sub></p>
+<p><sub>Also: pandas · WPF · REST APIs · embeddings and semantic search (RAG) · GitHub Actions</sub></p>
 
 <br />
 
