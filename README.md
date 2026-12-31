@@ -10,41 +10,22 @@ I'm **Berkay**, a developer interested in **backend development, AI, and data**.
 
 ### Selected projects
 
-<br />
-
 <table>
   <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/symNistaken/TaskbarVitals">
-        <img width="100%" src="assets/taskbar-vitals-banner.svg" alt="Taskbar Vitals" />
-      </a>
-      <p>Shows the battery of wireless mice, headsets, keyboards and controllers on the Windows taskbar, with CPU, GPU and RAM next to it. Continues the open-source BatteryHub project by krisgfx9.</p>
-      <p><sub>Windows 10/11 · Open source (GPL-3.0)</sub></p>
-      <br />
-      <a href="https://github.com/symNistaken/TaskbarVitals">View repository →</a> &nbsp; <a href="https://symnistaken.github.io/TaskbarVitals/">Website →</a>
-    <br /><br />
+    <td width="33%" valign="top">
+      <a href="https://github.com/symNistaken/TaskbarVitals"><img width="100%" src="assets/taskbar-vitals-banner.svg" alt="Taskbar Vitals" /></a>
+      <p><sub>Wireless device battery, CPU, GPU and RAM on the Windows taskbar. Continues BatteryHub by krisgfx9.</sub></p>
+      <p><sub><a href="https://github.com/symNistaken/TaskbarVitals">Repository</a> · <a href="https://symnistaken.github.io/TaskbarVitals/">Website</a></sub></p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/symNistaken/steam-agentai">
-        <img width="100%" src="assets/steam-agentai-banner.svg" alt="Steam AgentAI" />
-      </a>
-      <p>AI-powered game recommendations and player-profile analysis using Steam data.</p>
-      <p><sub>Python · Flask · Groq · Steam Web API</sub></p>
-      <br />
-      <a href="https://github.com/symNistaken/steam-agentai">View repository →</a>
-    <br /><br />
+    <td width="33%" valign="top">
+      <a href="https://github.com/symNistaken/steam-agentai"><img width="100%" src="assets/steam-agentai-banner.svg" alt="Steam AgentAI" /></a>
+      <p><sub>AI game recommendations and player-profile analysis using Steam data. Python, Flask, Groq.</sub></p>
+      <p><sub><a href="https://github.com/symNistaken/steam-agentai">Repository</a></sub></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://symnistaken.github.io/kozalak-demo/">
-        <img width="100%" src="assets/kozalak-banner.svg" alt="Kozalak Bungalov" />
-      </a>
-      <p>Serverless live demo and landing page for a bungalow reservation product.</p>
-      <p><sub>HTML · JavaScript · GitHub Pages</sub></p>
-      <br />
-      <a href="https://symnistaken.github.io/kozalak-demo/">Live demo →</a>
-    <br /><br />
+    <td width="33%" valign="top">
+      <a href="https://symnistaken.github.io/kozalak-demo/"><img width="100%" src="assets/kozalak-banner.svg" alt="Kozalak Bungalov" /></a>
+      <p><sub>Serverless demo and landing page for a bungalow reservation product. HTML, JavaScript.</sub></p>
+      <p><sub><a href="https://symnistaken.github.io/kozalak-demo/">Live demo</a></sub></p>
     </td>
   </tr>
 </table>
