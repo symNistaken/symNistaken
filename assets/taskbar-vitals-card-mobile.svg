@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="132" viewBox="0 0 185 84" role="img" aria-label="Taskbar Vitals: Device battery, CPU, GPU and RAM on the taskbar">
+<rect x=".5" y=".5" width="184" height="83" rx="8" fill="#1b1628" stroke="#3b3350"/>
+<g font-family="Arial, sans-serif"><text x="14" y="30" font-size="15" font-weight="700" fill="#f3eefc">Taskbar Vitals</text><text x="14" y="54" font-size="11.5" fill="#b9b0cf">Device battery, CPU, GPU</text><text x="14" y="70" font-size="11.5" fill="#b9b0cf">and RAM on the taskbar</text></g>
+<g fill="none" stroke="#c4b5fd" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" transform="translate(144 11) scale(.17)"><rect x="5" y="25" width="140" height="92" rx="19"/><path d="M145 53h10q6 0 6 6v24q0 6-6 6h-10M23 74h23l13-28 17 52 17-54 13 30h21"/></g>
+</svg>
