@@ -41,6 +41,12 @@ I'm **Berkay**, a developer interested in **backend development, AI, and data**.
 
 <br />
 
+### Activity
+
+<img src="assets/streak.svg" width="100%" alt="Contribution streak and activity over the last year" />
+
+<br />
+
 ### Contact
 
 <p>
