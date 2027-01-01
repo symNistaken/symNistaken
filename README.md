@@ -10,9 +10,12 @@ I'm **Berkay**, a developer interested in **backend development, AI, and data**.
 
 ### Selected projects
 
-- **[Taskbar Vitals](https://github.com/symNistaken/TaskbarVitals)**: wireless device battery, CPU, GPU and RAM on the Windows taskbar. Continues BatteryHub by krisgfx9. [Website](https://symnistaken.github.io/TaskbarVitals/)
-- **[Steam AgentAI](https://github.com/symNistaken/steam-agentai)**: AI game recommendations and player-profile analysis using Steam data.
-- **[Kozalak Bungalov](https://symnistaken.github.io/kozalak-demo/)**: live demo and landing page for a bungalow reservation product.
+<p>
+  <a href="https://github.com/symNistaken/TaskbarVitals"><img src="assets/taskbar-vitals-card.svg" width="185" alt="Taskbar Vitals: Device battery, CPU, GPU and RAM on the taskbar" /></a>
+  <a href="https://github.com/symNistaken/steam-agentai"><img src="assets/steam-agentai-card.svg" width="185" alt="Steam AgentAI: AI game recommendations from your Steam data" /></a>
+  <a href="https://symnistaken.github.io/kozalak-demo/"><img src="assets/kozalak-card.svg" width="185" alt="Kozalak: Live demo of a bungalow booking site" /></a>
+</p>
+<p><sub>Taskbar Vitals continues BatteryHub by krisgfx9 · <a href="https://symnistaken.github.io/TaskbarVitals/">Website</a></sub></p>
 
 <br />
 
