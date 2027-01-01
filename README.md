@@ -10,25 +10,9 @@ I'm **Berkay**, a developer interested in **backend development, AI, and data**.
 
 ### Selected projects
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/symNistaken/TaskbarVitals"><img width="100%" src="assets/taskbar-vitals-banner.svg" alt="Taskbar Vitals" /></a>
-      <p><sub>Wireless device battery, CPU, GPU and RAM on the Windows taskbar. Continues BatteryHub by krisgfx9.</sub></p>
-      <p><sub><a href="https://github.com/symNistaken/TaskbarVitals">Repository</a> · <a href="https://symnistaken.github.io/TaskbarVitals/">Website</a></sub></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/symNistaken/steam-agentai"><img width="100%" src="assets/steam-agentai-banner.svg" alt="Steam AgentAI" /></a>
-      <p><sub>AI game recommendations and player-profile analysis using Steam data. Python, Flask, Groq.</sub></p>
-      <p><sub><a href="https://github.com/symNistaken/steam-agentai">Repository</a></sub></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://symnistaken.github.io/kozalak-demo/"><img width="100%" src="assets/kozalak-banner.svg" alt="Kozalak Bungalov" /></a>
-      <p><sub>Serverless demo and landing page for a bungalow reservation product. HTML, JavaScript.</sub></p>
-      <p><sub><a href="https://symnistaken.github.io/kozalak-demo/">Live demo</a></sub></p>
-    </td>
-  </tr>
-</table>
+- **[Taskbar Vitals](https://github.com/symNistaken/TaskbarVitals)**: wireless device battery, CPU, GPU and RAM on the Windows taskbar. Continues BatteryHub by krisgfx9. [Website](https://symnistaken.github.io/TaskbarVitals/)
+- **[Steam AgentAI](https://github.com/symNistaken/steam-agentai)**: AI game recommendations and player-profile analysis using Steam data.
+- **[Kozalak Bungalov](https://symnistaken.github.io/kozalak-demo/)**: live demo and landing page for a bungalow reservation product.
 
 <br />
 

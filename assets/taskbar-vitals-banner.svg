@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="96" viewBox="0 0 360 96" role="img" aria-label="Taskbar Vitals">
-<rect width="360" height="96" rx="10" fill="#111827"/>
-<text x="24" y="57" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#f8fafc">Taskbar Vitals</text>
-<g fill="none" stroke="#4cc2ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" transform="translate(288 28) scale(.32)"><rect x="5" y="25" width="140" height="92" rx="19"/><path d="M145 53h10q6 0 6 6v24q0 6-6 6h-10M23 74h23l13-28 17 52 17-54 13 30h21"/></g>
-</svg>
