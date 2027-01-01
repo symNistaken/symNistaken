@@ -7,9 +7,9 @@ I'm **Berkay**, a developer interested in **backend development, AI, and data**.
 ### Selected projects
 
 <p>
-  <a href="https://github.com/symNistaken/TaskbarVitals"><picture><source media="(min-width: 1280px)" srcset="assets/taskbar-vitals-slim-wide.svg" /><source media="(max-width: 500px)" srcset="assets/taskbar-vitals-slim-mobile.svg" /><img src="assets/taskbar-vitals-card.svg" alt="Taskbar Vitals: Device battery, CPU, GPU and RAM on the taskbar" /></picture></a>
-  <a href="https://github.com/symNistaken/steam-agentai"><picture><source media="(min-width: 1280px)" srcset="assets/steam-agentai-slim-wide.svg" /><source media="(max-width: 500px)" srcset="assets/steam-agentai-slim-mobile.svg" /><img src="assets/steam-agentai-card.svg" alt="Steam AgentAI: AI game recommendations from your Steam data" /></picture></a>
-  <a href="https://symnistaken.github.io/kozalak-demo/"><picture><source media="(min-width: 1280px)" srcset="assets/kozalak-slim-wide.svg" /><source media="(max-width: 500px)" srcset="assets/kozalak-slim-mobile.svg" /><img src="assets/kozalak-card.svg" alt="Kozalak: Live demo of a bungalow booking site" /></picture></a>
+  <a href="https://github.com/symNistaken/TaskbarVitals"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-taskbar-vitals-light.svg" /><img src="assets/project-taskbar-vitals-dark.svg" alt="Taskbar Vitals: Device battery, CPU, GPU and RAM on the taskbar" /></picture></a>
+  <a href="https://github.com/symNistaken/steam-agentai"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-steam-agentai-light.svg" /><img src="assets/project-steam-agentai-dark.svg" alt="Steam AgentAI: AI game recommendations from your Steam data" /></picture></a>
+  <a href="https://symnistaken.github.io/kozalak-demo/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-kozalak-light.svg" /><img src="assets/project-kozalak-dark.svg" alt="Kozalak: Live demo of a bungalow booking site" /></picture></a>
 </p>
 
 ### Tech stack
