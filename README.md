@@ -16,7 +16,7 @@ I'm **Berkay**, a developer interested in **backend development, AI, and data**.
 ### Tech stack
 
 <p>
-  <img src="assets/tech-stack.svg" width="520" alt="Python, C#, JavaScript, HTML, CSS, Flask, .NET, Electron, OpenCV, scikit-learn, SQLite and Git" />
+  <img src="assets/tech-stack-row.svg" width="520" alt="Python, C#, JavaScript, HTML, CSS, Flask, .NET, Electron, OpenCV, scikit-learn, SQLite and Git" />
 </p>
 <p><sub>Also: pandas · WPF · REST APIs · embeddings and semantic search (RAG) · GitHub Actions</sub></p>
 
